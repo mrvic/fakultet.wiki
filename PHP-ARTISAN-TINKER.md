@@ -74,11 +74,11 @@ Illuminate\Database\Eloquent\Collection {#1106
          updated_at: null,
        },
   
-```  
 
-                  
-                                                           
+
+                                                      
 ### Pronađi županiju sa primarnim ključem 21 i promjeni joj naziv
+
 >>> **$z::find(21);**                                                                                                                                                       
 ```
 => Fakultet\Zupanija {#1329
